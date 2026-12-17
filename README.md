@@ -43,7 +43,7 @@ and report them clearly.
 
 ## 📫 Contact
 
-[jupamarin@gmail.com](mailto:jupamarin@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/juan-pablo-marin-otalvaro-1b787b20b) · [jupamarin@gmail.com](mailto:jupamarin@gmail.com)
 
 ---
 
