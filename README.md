@@ -1,16 +1,17 @@
 # Hi, I'm Juan Pablo Marín 👋
 
-**QA Engineer · Test Automation with Playwright** — Pereira, Colombia · 🌎 Open to 100% remote roles
+**QA Engineer · Test Automation with Playwright** — Pereira, Colombia · 🌎 Available now for 100% remote roles
 
-Systems and Computing Engineer with **1.5+ years in software testing and quality assurance**, currently **QA Analyst (Semi Senior) at SENA**,
-Colombia's National Learning Service, and **Microsoft Junior QA/Software Tester** certified.
+Systems and Computing Engineer with **1.5+ years in software testing and quality assurance**, most recently
+**QA Analyst (Semi Senior) at SENA**, Colombia's National Learning Service (contract, Feb–Dec 2026),
+and **Microsoft Junior QA/Software Tester** certified.
 More than 10 years in systems support and a Java / Spring Boot development background help me trace defects to their root cause
 and report them clearly.
 
 ## ✅ Highlights
 
 - Designed and ran **220+ manual functional test cases** (smoke, regression, exploratory) covering **90%** of critical requirements.
-- Built and maintain **45 Playwright E2E tests** with the Page Object Model and Cucumber/Gherkin BDD scenarios, cutting regression time by **35%**.
+- Built and maintained **45 Playwright E2E tests** with the Page Object Model and Cucumber/Gherkin BDD scenarios, cutting regression time by **35%**.
 - Validated **30+ REST API endpoints** with Postman, catching **14 contract and data defects** before production.
 - Logged and tracked **110+ defects** in Jira with severity, priority and reproducible steps; test plans and evidence in Confluence.
 
@@ -49,10 +50,10 @@ and report them clearly.
 <details>
 <summary>🇪🇸 En español</summary>
 
-Ingeniero de Sistemas y Computación con más de 1,5 años en pruebas y aseguramiento de la calidad de software, actualmente
-**Analista QA Semi Senior en el SENA** y con la certificación **Microsoft Junior QA/Software Tester**.
+Ingeniero de Sistemas y Computación con más de 1,5 años en pruebas y aseguramiento de la calidad de software, más recientemente
+como **Analista QA Semi Senior en el SENA** (contrato, feb–dic 2026), y con la certificación **Microsoft Junior QA/Software Tester**.
 Trabajo en pruebas funcionales manuales, automatización E2E con **Playwright** (Page Object Model, BDD con Cucumber/Gherkin),
 pruebas de API con **Postman** y verificación de datos con **SQL**, integradas en pipelines de CI/CD con SonarQube.
-Busco oportunidades de QA **100 % remotas**.
+Disponible de inmediato para oportunidades de QA **100 % remotas**.
 
 </details>
