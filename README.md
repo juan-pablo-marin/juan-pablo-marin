@@ -20,6 +20,7 @@ and report them clearly.
 | Project | What it shows |
 |---|---|
 | [**qa-automation-template**](https://github.com/juan-pablo-marin/qa-automation-template) | End-to-end QA setup: API tests (Postman/Newman), UI tests (Playwright + Page Objects, desktop and mobile), performance (k6 + Grafana), security (OWASP ZAP), CI with GitHub Actions, Jenkins and Docker |
+| [**playwright-e2e-toolshop**](https://github.com/juan-pablo-marin/playwright-e2e-toolshop) | Playwright + TypeScript against a public demo shop: BDD/Gherkin UI scenarios with Page Objects, API tests with Zod contract checks, daily CI on Chromium and Firefox, [live test report](https://juan-pablo-marin.github.io/playwright-e2e-toolshop/) |
 | [**user-story-tracker**](https://github.com/juan-pablo-marin/user-story-tracker) | Full-stack app to track the QA progress of user stories: React, Node/Express, PostgreSQL, end-to-end API tests in CI |
 | [**taiga-notifications**](https://github.com/juan-pablo-marin/taiga-notifications) | Automation that sends Discord reminders for due and overdue Taiga tasks, with a team dashboard; Bash + jq, FastAPI, shell and Python tests |
 | [**SpringBootRest**](https://github.com/juan-pablo-marin/SpringBootRest) | Spring Boot REST API with hexagonal architecture, JWT security and integration tests |
